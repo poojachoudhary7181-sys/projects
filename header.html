@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix India – Watch TV Shows Online</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background:#000;
+    color:#fff;
+}
+
+.main{
+    height:100vh;
+    background-size:cover;
+    background-position:center;
+    background-image: url("netflix\ bg\ image.jpg");
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 50px;
+}
+
+.logo{
+    color:#e50914;
+    font-size:48px;
+    font-weight:bold;
+}
+
+.navbar{
+    display:flex;
+    gap:20px;
+}
+
+button.signin{
+    background:#e50914;
+    border:none;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:4px;
+    font-weight:bold;
+}
+
+.hero-content{
+    text-align:center;
+    margin-top:150px;
+    padding:0 20px;
+}
+
+.hero-content h1{
+    font-size: 80PX;
+   
+}
+
+/* .hero-content h2{
+    margin:20px 0;
+    font-weight:400;
+} */
+
+.hero-content p{
+    margin-bottom:20px;
+}
+
+ .input{
+    padding:15px;
+    width:300px;
+    font-size:16px;
+    border:none;
+  
+} 
+
+.btn{
+    padding:15px 25px;
+    background:#e50914;
+    border:none;
+    color:#fff;
+    font-size:18px;
+
+}
+:root { --bg: #000; --card-bg: #1e293b; --red: #e50914; }
+        body { margin: 0; background: var(--bg); font-family: 'Segoe UI', sans-serif; color: white; overflow-x: hidden; }
+
+        /* --- SECTION 1: TOP SLIDER --- */
+        .slider-section { padding: 40px 0; }
+        .slider-title { padding-left: 60px; font-size: 24px; margin-bottom: 20px; }
+        
+        .slider-wrapper { position: relative; display: flex; align-items: center; padding: 0 40px; }
+        .slider-container { 
+            display: flex; gap: 50px; 
+            transition: transform 0.6s ease;
+            padding-left: 20px;
+        }
+
+        .card-item { position: relative; min-width: 200px; height: 300px; display: flex; align-items: flex-end; cursor: pointer; transition: 0.4s; }
+        .card-number { 
+            position: absolute; left: -45px; bottom: -10px; font-size: 120px; font-weight: 900; 
+            color: var(--bg); -webkit-text-stroke: 4px #555; z-index: 1; 
+        }
+        .image-card { 
+            position: relative; width: 100%; height: 90%; background-size: cover; 
+            background-position: center; border-radius: 8px; z-index: 2; 
+        }
+        .card-item:hover { transform: scale(1.1); z-index: 10; }
+        .card-item:hover .card-number { -webkit-text-stroke: 4px #fff; }
+
+        /* --- SECTION 2: BOTTOM DIV BOXES --- */
+        .reasons-section { padding: 60px; }
+        .reasons-title { font-size: 24px; margin-bottom: 30px; }
+        .reasons-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 20px; 
+        }
+        .reason-box { 
+            background: linear-gradient(145deg, #1e293b, #0f172a); 
+            padding: 30px; border-radius: 15px; position: relative;
+            min-height: 200px; border: 1px solid #334155;
+        }
+        .reason-box h3 { font-size: 22px; margin-top: 0; }
+        .reason-box p { color: #94a3b8; line-height: 1.6; }
+        .icon-placeholder { position: absolute; bottom: 20px; right: 20px; font-size: 40px; opacity: 0.8; }
+
+        /* Nav Buttons */
+        .nav-btn {
+            position: absolute; top: 50%; transform: translateY(-50%);
+            background: rgba(0,0,0,0.7); color: white; border: none; 
+            font-size: 30px; padding: 20px 10px; cursor: pointer; z-index: 20;
+        }
+        .next { right: 0; } .prev { left: 0; }
+              *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+.features{
+    padding:60px 8%;
+    margin-top: 280px;
+}
+
+.features h2{
+    font-size:28px;
+    margin-bottom:30px;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    position:relative;
+    min-height:280px;
+    padding:30px;
+    border-radius:20px;
+    background:linear-gradient(145deg,#1a1f3c,#2a0d2f);
+    box-shadow:0 0 30px rgba(0,0,0,0.7);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:15px;
+    color:#cfcfcf;
+    line-height:1.6;
+}
+
+/* icons */
+.icon{
+    position:absolute;
+    bottom:25px;
+    right:25px;
+    font-size:40px;
+    background:radial-gradient(circle,#ff4ecd,#6d28d9);
+    padding:15px;
+    border-radius:50%;
+}
+
+.faq-section{
+    max-width:900px;
+    margin:80px auto;
+    padding:20px;
+}
+
+.faq-section h1{
+    font-size:48px;
+    margin-bottom:30px;
+}
+
+.faq-item{
+    background:#303030;
+    margin-bottom:10px;
+}
+
+.faq-question{
+    padding:22px;
+    font-size:26px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+}
+
+.faq-question span{
+    font-size:40px;
+}
+
+.faq-answer{
+    max-height:0;
+    overflow:hidden;
+    background:#303030;
+    transition:max-height .4s ease;
+    border-top:1px solid #000;
+}
+
+.faq-answer p{
+    padding:22px;
+    font-size:24px;
+    line-height:1.5;
+}
+
+.faq-item.active .faq-answer{
+    max-height:300px;
+}
+
+.faq-item.active .faq-question span{
+    transform:rotate(45deg);
+    transition:.3s;
+}
+
+@media(max-width:600px){
+    .faq-section h1{
+        font-size:32px;
+    }
+    .faq-question{
+        font-size:20px;
+    }
+    .faq-answer p{
+        font-size:18px;
+    }
+}
+
+body{
+    margin:0;
+    background:#000;
+    font-family:Arial, Helvetica, sans-serif;
+    color:#fff;
+}
+
+.cta{
+    text-align:center;
+    padding:60px 20px 40px;
+}
+
+.cta p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.cta-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.cta-box input{
+    width:420px;
+    max-width:100%;
+    padding:18px;
+    font-size:18px;
+    background:#111;
+    border:1px solid #555;
+    color:#fff;
+    border-radius:4px;
+}
+
+.cta-box button{
+    padding:18px 32px;
+    font-size:22px;
+    background:#e50914;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    border-radius:4px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.cta-box button:hover{
+    background:#f6121d;
+}
+
+.footer{
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+    color:#b3b3b3;
+    font-size:15px;
+}
+
+.footer a{
+    color:#b3b3b3;
+    text-decoration:underline;
+}
+
+.footer-top{
+    margin-bottom:30px;
+}
+
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:18px;
+}
+
+.lang-select{
+    margin:30px 0;
+}
+
+.lang-select select{
+    background:#000;
+    color:#fff;
+    padding:10px 15px;
+    border:1px solid #777;
+    font-size:16px;
+}
+
+.footer-bottom{
+    margin-top:20px;
+}
+
+@media(max-width:600px){
+    .cta p{
+        font-size:18px;
+    }
+    .cta-box button{
+        width:100%;
+        justify-content:center;
+        font-size:20px;
+    }
+}
+ 
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+    <nav>
+        <div class="logo">NETFLIX</div>
+        <div class="navbar">
+            <select>
+                <option>English</option>
+            </select>
+            <button class="signin">Sign In</button>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Unlimited movies, TV shows and more</h1>
+        <h2>Starts at ₹149. Cancel anytime.</h2>
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+         <input type="email"class="input" placeholder="Email address">
+       <button class="btn">Get start</button>
+
+</div>
+<div class="slider-section">
+        <h2 class="slider-title">Top Services in India</h2>
+        <div class="slider-wrapper">
+            <button class="nav-btn prev" onclick="move(-1)">❮</button>
+            <button class="nav-btn next" onclick="move(1)">❯</button>
+            <div class="slider-container" id="track">
+                <div class="card-item">
+                   
+                    <div class="image-card" style="background-image: url('data:image/jpeg;base64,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');">
+                         <div class="card-number">1</div>
+                    </div>
+                </div>
+                <div class="card-item">
+                   
+                    <div class="image-card" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-TmEXCDCy2BI3_Jw_6z3BqM3cuuxrH18DGQ&s');">
+                         <div class="card-number">2</div>
+                    </div>
+                </div>
+                <div class="card-item">
+                    
+                    <div class="image-card" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8OXWdNPVG1TK6zuvHrgjIcBU5pNDAuFXkGQ&s');">
+                        <div class="card-number">3</div>
+                    </div>
+                </div>
+                <div class="card-item">
+                    
+                    <div class="image-card" style="background-image: url('https://picsum.photos/300/400?random=4');">
+                        <div class="card-number">4</div>
+                    </div>
+                </div>
+                   <div class="card-item">
+                    
+                    <div class="image-card" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiqCYI7DHVXCVwC1j5oqtwuQV4DabqecUv0A&shttps://picsum.photos/300/400?random=4');">
+                        <div class="card-number">5</div>
+                    </div>
+                </div>
+                    <div class="card-item">
+                    
+                    <div class="image-card" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNTpFslitjAZOC2Sx_5nim3InuQAlYXKS-5tybgqRwMw&s');">
+                        <div class="card-number">6</div>
+                    </div>
+                </div>
+                  
+                </div>
+            </div>
+        </div>
+    </div>
+
+   </div>
+<section class="features">
+    <h2>More reasons to join</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Enjoy on your TV</h3>
+            <p>
+                Watch on smart TVs, PlayStation, Xbox, Chromecast,
+                Apple TV, Blu-ray players and more.
+            </p>
+            <span class="icon tv">📺</span>
+        </div>
+
+        <div class="card">
+            <h3>Download your shows to watch offline</h3>
+            <p>
+                Save your favourites easily and always have something to watch.
+            </p>
+            <span class="icon download">⬇</span>
+        </div>
+
+        <div class="card">
+            <h3>Watch everywhere</h3>
+            <p>
+                Stream unlimited movies and TV shows on your phone,
+                tablet, laptop, and TV.
+            </p>
+            <span class="icon watch">🎥</span>
+        </div>
+
+        <div class="card">
+            <h3>Create profiles for kids</h3>
+            <p>
+                Send kids on adventures with their favourite characters
+                in a space made just for them.
+            </p>
+            <span class="icon kids">😊</span>
+        </div>
+
+    </div>
+    </section>
+    <div class="faq-section">
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            What is Netflix?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Netflix is a streaming service that offers a wide variety of TV shows,
+                movies, anime, documentaries, and more on thousands of internet-connected devices.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            How much does Netflix cost?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Watch Netflix on your smartphone, tablet, Smart TV, laptop, or streaming device,
+                all for one fixed monthly fee.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Where can I watch?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Watch anywhere, anytime. Sign in with your Netflix account to watch instantly on the web.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            How do I cancel?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Netflix is flexible. There are no annoying contracts and no commitments.
+                You can easily cancel your account online in two clicks.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            What can I watch on Netflix?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                Netflix has an extensive library of feature films, documentaries, TV shows,
+                anime, award-winning Netflix originals, and more.
+            </p>
+        </div>
+    </div>
+
+    <div class="faq-item">
+        <div class="faq-question">
+            Is Netflix good for kids?
+            <span>+</span>
+        </div>
+        <div class="faq-answer">
+            <p>
+                The Netflix Kids experience is included in your membership to give parents
+                control while kids enjoy family-friendly TV shows and movies.
+            </p>
+        </div>
+    </div>
+
+</div>
+ 
+
+<div class="cta">
+    <p>Ready to watch? Enter your email to create or restart your membership.</p>
+    <div class="cta-box">
+        <input type="email" placeholder="Email address">
+        <button>
+            Get Started
+            <span>›</span>
+        </button>
+    </div>
+</div>
+
+<footer class="footer">
+
+    <div class="footer-top">
+        Questions? Call <a href="#">000-800-919-1743</a>
+    </div>
+
+    <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Centre</a>
+        <a href="#">Account</a>
+        <a href="#">Media Centre</a>
+
+        <a href="#">Investor Relations</a>
+        <a href="#">Jobs</a>
+        <a href="#">Ways to Watch</a>
+        <a href="#">Terms of Use</a>
+
+        <a href="#">Privacy</a>
+        <a href="#">Cookie Preferences</a>
+        <a href="#">Corporate Information</a>
+        <a href="#">Contact Us</a>
+
+        <a href="#">Speed Test</a>
+        <a href="#">Legal Notices</a>
+        <a href="#">Only on Netflix</a>
+    </div>
+
+    <div class="lang-select">
+        <select>
+            <option>English</option>
+            <option>हिन्दी</option>
+        </select>
+    </div>
+
+    <div class="footer-bottom">
+        Netflix India
+        <br><br>
+        <small>
+            This page is protected by Google reCAPTCHA to ensure you're not a bot.
+            <a href=https://share.google/LxB0zlFfs2IiFtsm5>>Learn more</a>.
+        </small>
+    </div>
+    <script>
+        const track = document.getElementById('track');
+        let pos = 0;
+        function move(dir) {
+            pos += (dir * -250);
+            if (pos > 0) pos = 0;
+            if (pos < -500) pos = -500; // Adjust based on card count
+            track.style.transform = `translateX(${pos}px)`;
+        }
+        </script>
+
+
+
+
+
+
+
+
+</body>
+</html>
